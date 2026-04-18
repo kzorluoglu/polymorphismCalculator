@@ -11,6 +11,6 @@
     }
   },
   "require": {
-    "phpunit/phpunit": "^9.0"
+    "phpunit/phpunit": "^12.5"
   }
 }
